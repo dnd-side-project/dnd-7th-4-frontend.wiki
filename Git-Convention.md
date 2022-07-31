@@ -1,5 +1,3 @@
-# 📝 Git Convention
-
 ## Conventional Commit Messages
 ![image](https://user-images.githubusercontent.com/79739512/182026287-52d141fa-ec7d-44b3-8d0f-fc417a48d91d.png)
 
